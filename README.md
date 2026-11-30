@@ -85,3 +85,12 @@ Attribution Requirement，公开分发时注明出处如上。
 ## 许可证
 
 MIT（见 LICENSE）。
+
+## 安装（PyPI）
+
+```bash
+pip install pialuo         # 算子本体 + MCP 入口 pialuo-mcp（stdio JSON-RPC 2.0）
+```
+
+命令行：`pialuo <url>`（`--schema` 结构化提取、`--json`、`--no-robots` 等）；MCP 服务：`pialuo-mcp`。
+边界：无浏览器无 JS，动态渲染页拿不到正文。

@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pialuo"
+version = "0.1.0"
+description = "爬罗剔抉 pialuo — 轻量网页抓取与结构化提取算子：纯标准库零依赖，内存个位数 MB（提炼自 Crawl4AI 核心思路）"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "tanbopiao" }]
+keywords = ["crawler", "web-scraping", "llm", "mcp", "extractor", "yuanshu"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
+    "Topic :: Text Processing :: Markup :: HTML",
+]
+
+[project.urls]
+Homepage = "https://gitcode.com/zongyuangen/pialuo"
+Repository = "https://github.com/tanbopiao/pialuo"
+
+[project.scripts]
+pialuo = "pialuo.core:main"
+pialuo-mcp = "pialuo.mcp:main"
+
+[tool.setuptools]
+packages = ["pialuo"]
