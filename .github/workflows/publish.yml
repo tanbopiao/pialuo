@@ -19,6 +19,6 @@ jobs:
           python -m build
       - name: Publish
         run: |
-          python -m twine upload --non-interactive -u __token__ -p "${{ secrets.PYPI_TOKEN }}" dist/*
+          python -m twine upload --non-interactive --skip-existing -u __token__ -p "${{ secrets.PYPI_TOKEN }}" dist/*
         env:
           PYPI_TOKEN: ${{ secrets.PYPI_TOKEN }}
