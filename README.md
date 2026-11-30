@@ -35,6 +35,19 @@ schema 格式（JsonCss 风格）：
 
 选择器支持子集：`tag`、`.class`、`#id`、后代空格组合。
 
+## MCP 服务
+
+仓库内 `mcp_server.py` 提供 JSON-RPC 2.0 over stdio 的 MCP 服务（零依赖），
+任何支持 MCP 的客户端可直接接入：
+
+```bash
+python mcp_server.py
+```
+
+工具：
+- `fetch_page(url, timeout?, retries?, word_threshold?)` —— 抓取网页并清洗为 LLM 友好 Markdown；
+- `extract_structured(url, schema)` —— 按 JsonCss 风格 schema 做结构化提取，无需 LLM。
+
 ## 与 Crawl4AI 的取舍对比
 
 | 维度 | Crawl4AI（上游） | pialuo（本算子） |
