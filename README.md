@@ -95,3 +95,18 @@ pip install pialuo         # 算子本体 + MCP 入口 pialuo-mcp（stdio JSON-R
 
 命令行：`pialuo <url>`（`--schema` 结构化提取、`--json`、`--no-robots` 等）；MCP 服务：`pialuo-mcp`。
 边界：无浏览器无 JS，动态渲染页拿不到正文。
+
+## MCP Client Configuration
+
+Published on PyPI as `pialuo`. For MCP clients (Cline, Cherry Studio, Cursor, etc.):
+
+```json
+{
+  "mcpServers": {
+    "pialuo": {
+      "command": "uvx",
+      "args": ["--from", "pialuo", "pialuo-mcp"]
+    }
+  }
+}
+```
