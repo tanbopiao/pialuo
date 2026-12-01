@@ -110,3 +110,7 @@ Published on PyPI as `pialuo`. For MCP clients (Cline, Cherry Studio, Cursor, et
   }
 }
 ```
+
+---
+
+*元极恒一 · ZONGYUAN-ROOT · tanbopiao ｜ 体系主页：[github.com/tanbopiao](https://github.com/tanbopiao)*
