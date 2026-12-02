@@ -1,3 +1,5 @@
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/tanbopiao/pialuo)
+
 <!-- mcp-name: io.github.tanbopiao/pialuo -->
 # pialuo —— 爬罗剔抉，刮垢磨光
 
