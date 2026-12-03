@@ -1,6 +1,8 @@
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/tanbopiao/pialuo)
 
 <!-- mcp-name: io.github.tanbopiao/pialuo -->
+[![pialuo PickAPlugin](https://pickaplugin.com/badge/pialuo.svg)](https://pickaplugin.com/p/pialuo)
+
 # pialuo —— 爬罗剔抉，刮垢磨光
 
 轻量化网页抓取与内容提炼算子。抓取网页、按文本密度剪枝去噪，输出 LLM 友好的
