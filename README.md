@@ -5,6 +5,8 @@
 
 # pialuo —— 爬罗剔抉，刮垢磨光
 
+Lightweight web extraction and cleaning for AI agents — fetch public pages, strip noise, return clean Markdown as MCP tools. Independently rewritten; inspiration credited to the upstream.
+
 [![中文MCP工具目录](https://tanbopiao.github.io/tanbopiao/badge/mcp-mulu.svg)](https://tanbopiao.github.io/tanbopiao/) [![Chinese MCP Directory](https://tanbopiao.github.io/tanbopiao/badge/mcp-mulu-en.svg)](https://tanbopiao.github.io/tanbopiao/en.html)
 轻量化网页抓取与内容提炼算子。抓取网页、按文本密度剪枝去噪，输出 LLM 友好的
 Markdown 或按 CSS 选择器 schema 提取结构化 JSON。
