@@ -123,6 +123,12 @@ Published on PyPI as `pialuo`. For MCP clients (Cline, Cherry Studio, Cursor, et
 Siblings: [tanze](https://github.com/tanbopiao/tanze) (deep research) · [wengu](https://github.com/tanbopiao/wengu) (cross-session memory) · [jiwei](https://github.com/tanbopiao/jiwei) (pixel effects) · [constraint-runtime](https://github.com/tanbopiao/constraint-runtime) (constraint governance) · [agent-eval-engine](https://github.com/tanbopiao/agent-eval-engine) (verifiable evaluation) · [all works](https://github.com/tanbopiao)
 <!-- ECOSYSTEM:END -->
 
+
+<!-- STAR:START -->
+---
+💡 If this tool is useful to you, a ⭐ on the repo helps other developers discover it.
+<!-- STAR:END -->
+
 <!-- PORTAL:START (auto portal links, do not remove) -->
 
 ---
