@@ -18,20 +18,49 @@ Markdown 或按 CSS 选择器 schema 提取结构化 JSON。
 
 纯 Python 标准库实现，零第三方依赖，单文件 666 行。
 
-## 用法
+## 安装
+
+```bash
+pip install pialuo
+```
+
+装完即得两个命令：`pialuo`（命令行抓取）和 `pialuo-mcp`（MCP 服务）。
+
+## 用法（pip 安装后）
 
 ```bash
 # 抓取并输出清洗后的 Markdown
-python pialuo.py https://www.python.org/
+pialuo https://www.python.org/
 
 # 输出到文件，显示耗时与内存
-python pialuo.py https://www.python.org/ --out page.md --profile
+pialuo https://www.python.org/ --out page.md --profile
 
 # 按 schema 提取结构化 JSON（无需 LLM）
-python pialuo.py https://www.python.org/ --schema schema.json
+pialuo https://www.python.org/ --schema schema.json
 ```
 
-schema 格式（JsonCss 风格）：
+## MCP 服务
+
+pip 安装后直接启动，任何支持 MCP 的客户端可接入：
+
+```bash
+pialuo-mcp    # stdio JSON-RPC 2.0，零依赖
+```
+
+工具：
+- `fetch_page(url, timeout?, retries?, word_threshold?)` —— 抓取网页并清洗为 LLM 友好 Markdown；
+- `extract_structured(url, schema)` —— 按 JsonCss 风格 schema 做结构化提取，无需 LLM。
+
+## 克隆仓库运行
+
+从源码克隆本仓时，也可直接用仓库内文件：
+
+```bash
+python pialuo.py https://www.python.org/          # 算子本体
+python mcp_server.py                              # MCP 服务
+```
+
+## schema 格式
 
 ```json
 {
@@ -96,15 +125,6 @@ Attribution Requirement，公开分发时注明出处如上。
 
 MIT（见 LICENSE）。
 
-## 安装（PyPI）
-
-```bash
-pip install pialuo         # 算子本体 + MCP 入口 pialuo-mcp（stdio JSON-RPC 2.0）
-```
-
-命令行：`pialuo <url>`（`--schema` 结构化提取、`--json`、`--no-robots` 等）；MCP 服务：`pialuo-mcp`。
-边界：无浏览器无 JS，动态渲染页拿不到正文。
-
 ## MCP Client Configuration
 
 Published on PyPI as `pialuo`. For MCP clients (Cline, Cherry Studio, Cursor, etc.):
@@ -148,3 +168,4 @@ Published on PyPI as `pialuo`. For MCP clients (Cline, Cherry Studio, Cursor, et
 
 <p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
 <!-- PORTAL:END -->
+

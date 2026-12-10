@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pialuo"
-version = "0.1.2"
+version = "0.1.3"
 description = "爬罗剔抉 pialuo — 轻量网页抓取与结构化提取算子：纯标准库零依赖，内存个位数 MB（提炼自 Crawl4AI 核心思路）"
 readme = "README.md"
 requires-python = ">=3.10"
